@@ -187,7 +187,6 @@ int main() {
                 cout << "Invalid choice\n";
         }
     }
-
-    cout << "Exiting.\n";
     return 0;
 }
+
